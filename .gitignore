@@ -1,0 +1,16 @@
+# ignores cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ignores virtual env
+sudvenv/
+
+# macOS-specific ignore
+.DS_Store
+
+# VSCode
+.vscode/
+
+# env files
+.env
